@@ -1,0 +1,8 @@
+# Contoh payload file (bisa dibaca dari SPIFFS jika diimplementasikan)
+# Format: satu baris = satu command
+
+whoami
+ipconfig /all
+net user
+systeminfo
+tasklist
